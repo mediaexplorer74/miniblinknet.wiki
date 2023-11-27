@@ -13,8 +13,7 @@ MiniBlink (далее — MB) — это полностью бесплатный
 Шаг 2. Начните с простого окна
 одна исполняемая программа
 Начнем с простого веб-окна, в котором можно открыть веб-страницу:
-
-![image](https://github.com/mediaexplorer74/miniblinknet/assets/12032735/06a31f43-d311-4be8-8a13-1df4f2edd143)
+![image](https://github.com/mediaexplorer74/miniblinknet/assets/12032735/5594aec1-75b0-48bf-955c-e614a724d53f)
 
 В среде Windows поместите заголовочный файл в текущий каталог, выберите подходящую версию miniblink_****_x32.dll, поместите его в текущий каталог и переименуйте mb.dll.
 
@@ -69,7 +68,7 @@ mbUninitВыполните операции по очистке.
 void MB_CALL_TYPE onDocumentReady(mbWebView  webView, void* параметр , mbWebFrameHandle frameId)
 { 
 if(mbIsMainFrame(webView ,frameId)){mbRunJsnullptr,nullptr,,,истина,"alert(1);"frameId,webView(       
-              
+      
     
 
 
